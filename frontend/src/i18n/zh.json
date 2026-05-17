@@ -1,0 +1,222 @@
+{
+  "common": {
+    "brandName": "DataMiner",
+    "copy": "复制",
+    "copied": "已复制",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "dismiss": "关闭",
+    "notifications": "通知"
+  },
+  "app": {
+    "sessionSidebar": "会话侧栏",
+    "openSidebar": "打开侧栏",
+    "openFilesPanel": "打开文件面板",
+    "switchToLightMode": "切换为浅色模式",
+    "switchToDarkMode": "切换为深色模式",
+    "langSwitch": "EN"
+  },
+  "sidebar": {
+    "conversations": "对话列表",
+    "closeSidebar": "关闭侧栏",
+    "newChat": "新建对话",
+    "emptyState": "您的对话记录将显示在这里",
+    "deleteTitle": "删除对话？",
+    "deleteMessage": "此操作将永久删除该对话及其所有数据。",
+    "deleteConfirm": "删除",
+    "deleteSession": "删除 {{title}}",
+    "toastDeleted": "对话已删除",
+    "toastDeleteFailed": "删除会话失败",
+    "toastLoadFailed": "加载会话失败",
+    "searchPlaceholder": "搜索对话..."
+  },
+  "chatInput": {
+    "placeholder": "描述你需要的数据，或直接上传文件...",
+    "messageInput": "消息输入框",
+    "uploadFile": "上传文件",
+    "stopGenerating": "停止",
+    "sendMessage": "发送",
+    "uploading": "上传中... {{progress}}%",
+    "hint": "拖放文件上传 · Shift+Enter 换行",
+    "removeFile": "移除 {{name}}",
+    "toastSessionFailed": "创建会话失败",
+    "toastUploadFailed": "上传失败：{{name}}",
+    "toastConnectionLost": "连接已断开，请重试。",
+    "errorTimeout": "连接超时，Agent 可能仍在后台运行。请稍后刷新查看结果。",
+    "errorDisconnect": "连接中断，请重试。",
+    "uploadPrefix": "我上传了文件 {{filename}}\n\n",
+    "defaultAction": "请查看并处理 {{filename}}",
+    "uploadedNotice": "已上传 {{filename}}"
+  },
+  "actionCard": {
+    "lines": "{{count}} 行",
+    "running": "运行中",
+    "writing": "编写中...",
+    "preparing": "准备中...",
+    "output": "输出",
+    "streaming": "输出中...",
+    "exitCode": "退出码: {{code}}"
+  },
+  "messageList": {
+    "statusThinking": "思考中...",
+    "statusWriting": "正在写 {{lang}} 代码...",
+    "statusExecuting": "正在运行 {{lang}}...",
+    "statusAnalyzing": "分析结果中...",
+    "execLog": "执行日志 ({{count}} 行)"
+  },
+  "dataPanel": {
+    "title": "输出文件",
+    "empty": "Agent 生成的文件会显示在这里",
+    "cleanedFiles": "已清洗文件",
+    "allFiles": "所有文件",
+    "previewFailed": "预览加载失败"
+  },
+  "welcome": {
+    "subtitle": "告诉我你需要什么数据，剩下的交给我",
+    "formats": "支持 CSV、TSV、Excel、JSON、H5AD、Parquet 等格式 — 拖放或点击上传",
+    "examples": {
+      "search": {
+        "label": "搜索数据",
+        "desc": "多组学、临床、生存信息",
+        "query": "帮我找乳腺癌的基因表达和临床数据，需要包含 ER、PR、HER2 状态和生存信息"
+      },
+      "download": {
+        "label": "下载并标准化",
+        "desc": "GEO 数据集自动清洗",
+        "query": "下载 GSE20685 数据集，标准化所有临床字段，输出数据字典"
+      },
+      "process": {
+        "label": "清洗脏数据",
+        "desc": "点击体验：附带一份示例脏数据",
+        "query": "帮我清洗这个临床数据，统一所有字段编码（grade、stage、ER/PR/HER2），处理缺失值，输出标准化文件和数据字典"
+      },
+      "web": {
+        "label": "网络搜索数据",
+        "desc": "从论文、数据库、网页发现数据",
+        "query": "搜索 2025 年 Nature 发表的肝癌单细胞图谱数据集"
+      },
+      "general": {
+        "label": "任意数据源",
+        "desc": "不限于生物医学",
+        "query": "从 WHO 网站获取全球 COVID-19 疫苗接种覆盖率数据"
+      },
+      "explain": {
+        "label": "解读数据集",
+        "desc": "快速了解字段含义和数据质量",
+        "query": "帮我看看 GSE96058 这个数据集有什么，有多少样本，包含哪些临床字段"
+      }
+    }
+  },
+  "confirmDialog": {
+    "defaultCancel": "取消",
+    "defaultConfirm": "确认"
+  },
+  "errorBoundary": {
+    "title": "出了点问题",
+    "fallbackMessage": "发生了意外错误。",
+    "tryAgain": "重试"
+  },
+  "auth": {
+    "username": "用户名",
+    "password": "密码",
+    "login": "登录",
+    "register": "注册",
+    "switchToLogin": "已有账号？去登录",
+    "switchToRegister": "没有账号？去注册",
+    "userExists": "用户名已存在",
+    "invalidCredentials": "用户名或密码错误",
+    "accountDisabled": "账号已被禁用",
+    "error": "出了点问题，请重试",
+    "logout": "退出登录",
+    "backToHome": "返回首页"
+  },
+  "admin": {
+    "title": "管理后台",
+    "overview": "概览",
+    "users": "用户管理",
+    "sessions": "会话管理",
+    "username": "用户名",
+    "role": "角色",
+    "createdAt": "注册时间",
+    "sessionTitle": "标题",
+    "updatedAt": "更新时间",
+    "actions": "操作",
+    "confirmDeleteUser": "确定删除该用户？",
+    "confirmDeleteUserMsg": "此操作将永久删除该用户及其所有会话和数据。",
+    "confirmDeleteSession": "确定删除该会话？",
+    "confirmDeleteSessionMsg": "此操作将永久删除该会话及其所有消息。",
+    "confirmRoleChange": "确定将 {{user}} 的角色改为 {{role}}？",
+    "confirmRoleChangeMsg": "此操作将立即更改该用户的权限。",
+    "toggleRole": "切换角色",
+    "resetPassword": "重置密码",
+    "resetPasswordFor": "重置 {{user}} 的密码：",
+    "newPassword": "新密码",
+    "resetConfirm": "重置",
+    "passwordResetDone": "密码已重置",
+    "totalUsers": "用户数",
+    "totalSessions": "会话数",
+    "totalMessages": "消息数",
+    "diskUsage": "磁盘占用",
+    "status": "状态",
+    "statusActive": "正常",
+    "statusDisabled": "已禁用",
+    "disable": "禁用",
+    "enable": "启用",
+    "confirmDisable": "确定禁用 {{user}}？",
+    "confirmDisableMsg": "该用户将无法登录，直到重新启用。",
+    "confirmEnable": "确定启用 {{user}}？",
+    "confirmEnableMsg": "该用户将恢复登录权限。",
+    "userDisabled": "用户已禁用",
+    "userEnabled": "用户已启用",
+    "userDeleted": "用户已删除",
+    "sessionDeleted": "会话已删除",
+    "roleUpdated": "角色已更新",
+    "operationFailed": "操作失败",
+    "sessionCount": "会话数",
+    "messageCount": "消息数",
+    "searchUsers": "搜索用户...",
+    "searchSessions": "按标题或用户名搜索...",
+    "deleteSelected": "删除选中 ({{count}})",
+    "confirmBatchDeleteUsers": "确定删除 {{count}} 个选中的用户？",
+    "confirmBatchDeleteUsersMsg": "此操作将永久删除所有选中用户及其数据。",
+    "confirmBatchDeleteSessions": "确定删除 {{count}} 个选中的会话？",
+    "confirmBatchDeleteSessionsMsg": "此操作将永久删除所有选中的会话。",
+    "batchDeleteDone": "已删除 {{count}} 项",
+    "auditLogs": "审计日志",
+    "logTime": "时间",
+    "logAdmin": "管理员",
+    "logAction": "操作",
+    "logTarget": "目标",
+    "logDetail": "详情",
+    "noLogs": "暂无审计日志",
+    "action_delete_user": "删除用户",
+    "action_delete_session": "删除会话",
+    "action_update_role": "更改角色",
+    "action_reset_password": "重置密码",
+    "action_update_status": "更改状态"
+  },
+  "commandMenu": {
+    "placeholder": "搜索操作、会话...",
+    "noResults": "未找到结果",
+    "actions": "操作",
+    "sessions": "最近会话",
+    "newChat": "新建对话",
+    "openSidebar": "打开侧栏",
+    "closeSidebar": "关闭侧栏",
+    "openPanel": "打开文件面板",
+    "closePanel": "关闭文件面板",
+    "darkMode": "切换为深色模式",
+    "lightMode": "切换为浅色模式",
+    "switchLang": "切换语言"
+  },
+  "datasetChoice": {
+    "confirm": "确认选择",
+    "hint": "点击选择",
+    "selected": "已选 {{count}} 个",
+    "replyPrefix": "我选择了以下数据集",
+    "replyTemplate": "我选择了以下数据集：\n{{datasets}}",
+    "selectThis": "选择此数据集",
+    "alreadySelected": "已选择"
+  }
+}

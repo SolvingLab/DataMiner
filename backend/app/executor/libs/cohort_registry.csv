@@ -1,0 +1,57 @@
+source,cohort_id,name,description,organism,data_types,n_samples,access_url
+xena,TCGA-ACC,Adrenocortical Carcinoma,TCGA adrenocortical carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,79,https://tcga.xenahubs.net
+xena,TCGA-BLCA,Bladder Urothelial Carcinoma,TCGA bladder urothelial carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,412,https://tcga.xenahubs.net
+xena,TCGA-BRCA,Breast Invasive Carcinoma,TCGA breast invasive carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,1098,https://tcga.xenahubs.net
+xena,TCGA-CESC,Cervical Squamous Cell Carcinoma,TCGA cervical squamous cell carcinoma and endocervical adenocarcinoma project,Homo sapiens,expression;clinical;mutation;cnv,304,https://tcga.xenahubs.net
+xena,TCGA-CHOL,Cholangiocarcinoma,TCGA cholangiocarcinoma project,Homo sapiens,expression;clinical;mutation;cnv,36,https://tcga.xenahubs.net
+xena,TCGA-COAD,Colon Adenocarcinoma,TCGA colon adenocarcinoma (colorectal cancer) project,Homo sapiens,expression;clinical;mutation;cnv,461,https://tcga.xenahubs.net
+xena,TCGA-DLBC,Diffuse Large B-cell Lymphoma,TCGA diffuse large B-cell lymphoma project,Homo sapiens,expression;clinical;mutation;cnv,48,https://tcga.xenahubs.net
+xena,TCGA-ESCA,Esophageal Carcinoma,TCGA esophageal carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,185,https://tcga.xenahubs.net
+xena,TCGA-GBM,Glioblastoma Multiforme,TCGA glioblastoma multiforme project,Homo sapiens,expression;clinical;mutation;cnv,617,https://tcga.xenahubs.net
+xena,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,TCGA head and neck squamous cell carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,528,https://tcga.xenahubs.net
+xena,TCGA-KICH,Kidney Chromophobe,TCGA kidney chromophobe project,Homo sapiens,expression;clinical;mutation;cnv,66,https://tcga.xenahubs.net
+xena,TCGA-KIRC,Kidney Renal Clear Cell Carcinoma,TCGA kidney renal clear cell carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,537,https://tcga.xenahubs.net
+xena,TCGA-KIRP,Kidney Renal Papillary Cell Carcinoma,TCGA kidney renal papillary cell carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,291,https://tcga.xenahubs.net
+xena,TCGA-LAML,Acute Myeloid Leukemia,TCGA acute myeloid leukemia project,Homo sapiens,expression;clinical;mutation;cnv,200,https://tcga.xenahubs.net
+xena,TCGA-LGG,Brain Lower Grade Glioma,TCGA brain lower grade glioma project,Homo sapiens,expression;clinical;mutation;cnv,516,https://tcga.xenahubs.net
+xena,TCGA-LIHC,Liver Hepatocellular Carcinoma,TCGA liver hepatocellular carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,377,https://tcga.xenahubs.net
+xena,TCGA-LUAD,Lung Adenocarcinoma,TCGA lung adenocarcinoma project,Homo sapiens,expression;clinical;mutation;cnv,585,https://tcga.xenahubs.net
+xena,TCGA-LUSC,Lung Squamous Cell Carcinoma,TCGA lung squamous cell carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,504,https://tcga.xenahubs.net
+xena,TCGA-MESO,Mesothelioma,TCGA mesothelioma project,Homo sapiens,expression;clinical;mutation;cnv,87,https://tcga.xenahubs.net
+xena,TCGA-OV,Ovarian Serous Cystadenocarcinoma,TCGA ovarian serous cystadenocarcinoma project,Homo sapiens,expression;clinical;mutation;cnv,608,https://tcga.xenahubs.net
+xena,TCGA-PAAD,Pancreatic Adenocarcinoma,TCGA pancreatic adenocarcinoma project,Homo sapiens,expression;clinical;mutation;cnv,185,https://tcga.xenahubs.net
+xena,TCGA-PCPG,Pheochromocytoma and Paraganglioma,TCGA pheochromocytoma and paraganglioma project,Homo sapiens,expression;clinical;mutation;cnv,179,https://tcga.xenahubs.net
+xena,TCGA-PRAD,Prostate Adenocarcinoma,TCGA prostate adenocarcinoma project,Homo sapiens,expression;clinical;mutation;cnv,500,https://tcga.xenahubs.net
+xena,TCGA-READ,Rectum Adenocarcinoma,TCGA rectum adenocarcinoma (colorectal cancer) project,Homo sapiens,expression;clinical;mutation;cnv,171,https://tcga.xenahubs.net
+xena,TCGA-SARC,Sarcoma,TCGA sarcoma project,Homo sapiens,expression;clinical;mutation;cnv,261,https://tcga.xenahubs.net
+xena,TCGA-SKCM,Skin Cutaneous Melanoma,TCGA skin cutaneous melanoma project,Homo sapiens,expression;clinical;mutation;cnv,470,https://tcga.xenahubs.net
+xena,TCGA-STAD,Stomach Adenocarcinoma,TCGA stomach adenocarcinoma project,Homo sapiens,expression;clinical;mutation;cnv,443,https://tcga.xenahubs.net
+xena,TCGA-TGCT,Testicular Germ Cell Tumors,TCGA testicular germ cell tumors project,Homo sapiens,expression;clinical;mutation;cnv,150,https://tcga.xenahubs.net
+xena,TCGA-THCA,Thyroid Carcinoma,TCGA thyroid carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,507,https://tcga.xenahubs.net
+xena,TCGA-THYM,Thymoma,TCGA thymoma project,Homo sapiens,expression;clinical;mutation;cnv,124,https://tcga.xenahubs.net
+xena,TCGA-UCEC,Uterine Corpus Endometrial Carcinoma,TCGA uterine corpus endometrial carcinoma project,Homo sapiens,expression;clinical;mutation;cnv,560,https://tcga.xenahubs.net
+xena,TCGA-UCS,Uterine Carcinosarcoma,TCGA uterine carcinosarcoma project,Homo sapiens,expression;clinical;mutation;cnv,57,https://tcga.xenahubs.net
+xena,TCGA-UVM,Uveal Melanoma,TCGA uveal melanoma project,Homo sapiens,expression;clinical;mutation;cnv,80,https://tcga.xenahubs.net
+xena,GTEx,Genotype-Tissue Expression,Normal tissue gene expression from GTEx consortium,Homo sapiens,expression;clinical;genotype,17382,https://toil.xenahubs.net
+xena,TARGET-AML,TARGET Acute Myeloid Leukemia,Therapeutically Applicable Research to Generate Effective Treatments - AML,Homo sapiens,expression;clinical;mutation;cnv,411,https://toil.xenahubs.net
+xena,TARGET-NBL,TARGET Neuroblastoma,Therapeutically Applicable Research to Generate Effective Treatments - Neuroblastoma,Homo sapiens,expression;clinical;mutation;cnv,221,https://toil.xenahubs.net
+xena,TARGET-WT,TARGET Wilms Tumor,Therapeutically Applicable Research to Generate Effective Treatments - Wilms Tumor,Homo sapiens,expression;clinical;mutation;cnv,139,https://toil.xenahubs.net
+xena,TARGET-RT,TARGET Rhabdoid Tumor,Therapeutically Applicable Research to Generate Effective Treatments - Rhabdoid Tumor,Homo sapiens,expression;clinical;mutation;cnv,72,https://toil.xenahubs.net
+xena,PCAWG,Pan-Cancer Analysis of Whole Genomes,ICGC/TCGA Pan-Cancer Analysis of Whole Genomes,Homo sapiens,expression;clinical;mutation;cnv,2834,https://pcawg.xenahubs.net
+xena,CCLE,Cancer Cell Line Encyclopedia,Broad Institute Cancer Cell Line Encyclopedia,Homo sapiens,expression;clinical;mutation;cnv,1457,https://cellline.xenahubs.net
+cbio,brca_metabric,METABRIC Breast Cancer,"Molecular taxonomy of breast cancer, METABRIC cohort",Homo sapiens,expression;clinical;mutation;cnv,2509,https://www.cbioportal.org/study/summary?id=brca_metabric
+cbio,coadread_tcga_pan_can_atlas_2018,Colorectal Adenocarcinoma (TCGA PanCan),TCGA PanCancer Atlas colorectal adenocarcinoma study,Homo sapiens,expression;clinical;mutation;cnv,594,https://www.cbioportal.org/study/summary?id=coadread_tcga_pan_can_atlas_2018
+cbio,msk_impact_2017,MSK-IMPACT Clinical Sequencing Cohort,Memorial Sloan Kettering targeted sequencing clinical cohort,Homo sapiens,clinical;mutation;cnv,10945,https://www.cbioportal.org/study/summary?id=msk_impact_2017
+cbio,prad_tcga_pan_can_atlas_2018,Prostate Adenocarcinoma (TCGA PanCan),TCGA PanCancer Atlas prostate adenocarcinoma study,Homo sapiens,expression;clinical;mutation;cnv,494,https://www.cbioportal.org/study/summary?id=prad_tcga_pan_can_atlas_2018
+cbio,luad_tcga_pan_can_atlas_2018,Lung Adenocarcinoma (TCGA PanCan),TCGA PanCancer Atlas lung adenocarcinoma study,Homo sapiens,expression;clinical;mutation;cnv,566,https://www.cbioportal.org/study/summary?id=luad_tcga_pan_can_atlas_2018
+cbio,lihc_tcga_pan_can_atlas_2018,Liver Hepatocellular Carcinoma (TCGA PanCan),TCGA PanCancer Atlas liver hepatocellular carcinoma study,Homo sapiens,expression;clinical;mutation;cnv,372,https://www.cbioportal.org/study/summary?id=lihc_tcga_pan_can_atlas_2018
+cbio,paad_tcga_pan_can_atlas_2018,Pancreatic Adenocarcinoma (TCGA PanCan),TCGA PanCancer Atlas pancreatic adenocarcinoma study,Homo sapiens,expression;clinical;mutation;cnv,184,https://www.cbioportal.org/study/summary?id=paad_tcga_pan_can_atlas_2018
+cbio,brca_tcga_pan_can_atlas_2018,Breast Invasive Carcinoma (TCGA PanCan),TCGA PanCancer Atlas breast invasive carcinoma study,Homo sapiens,expression;clinical;mutation;cnv,1084,https://www.cbioportal.org/study/summary?id=brca_tcga_pan_can_atlas_2018
+cbio,ov_tcga_pan_can_atlas_2018,Ovarian Serous Cystadenocarcinoma (TCGA PanCan),TCGA PanCancer Atlas ovarian serous cystadenocarcinoma study,Homo sapiens,expression;clinical;mutation;cnv,585,https://www.cbioportal.org/study/summary?id=ov_tcga_pan_can_atlas_2018
+cbio,glioma_msk_2018,Glioma (MSK 2018),MSK glioma targeted sequencing study,Homo sapiens,clinical;mutation;cnv,1004,https://www.cbioportal.org/study/summary?id=glioma_msk_2018
+cbio,lusc_tcga_pan_can_atlas_2018,Lung Squamous Cell Carcinoma (TCGA PanCan),TCGA PanCancer Atlas lung squamous cell carcinoma study,Homo sapiens,expression;clinical;mutation;cnv,487,https://www.cbioportal.org/study/summary?id=lusc_tcga_pan_can_atlas_2018
+cbio,stad_tcga_pan_can_atlas_2018,Stomach Adenocarcinoma (TCGA PanCan),TCGA PanCancer Atlas stomach adenocarcinoma study,Homo sapiens,expression;clinical;mutation;cnv,440,https://www.cbioportal.org/study/summary?id=stad_tcga_pan_can_atlas_2018
+cbio,ucec_tcga_pan_can_atlas_2018,Uterine Corpus Endometrial Carcinoma (TCGA PanCan),TCGA PanCancer Atlas uterine corpus endometrial carcinoma study,Homo sapiens,expression;clinical;mutation;cnv,529,https://www.cbioportal.org/study/summary?id=ucec_tcga_pan_can_atlas_2018
+cbio,blca_tcga_pan_can_atlas_2018,Bladder Urothelial Carcinoma (TCGA PanCan),TCGA PanCancer Atlas bladder urothelial carcinoma study,Homo sapiens,expression;clinical;mutation;cnv,411,https://www.cbioportal.org/study/summary?id=blca_tcga_pan_can_atlas_2018
+cbio,skcm_tcga_pan_can_atlas_2018,Skin Cutaneous Melanoma (TCGA PanCan),TCGA PanCancer Atlas skin cutaneous melanoma study,Homo sapiens,expression;clinical;mutation;cnv,448,https://www.cbioportal.org/study/summary?id=skcm_tcga_pan_can_atlas_2018
+cbio,hnsc_tcga_pan_can_atlas_2018,Head and Neck Squamous Cell Carcinoma (TCGA PanCan),TCGA PanCancer Atlas head and neck squamous cell carcinoma study,Homo sapiens,expression;clinical;mutation;cnv,523,https://www.cbioportal.org/study/summary?id=hnsc_tcga_pan_can_atlas_2018

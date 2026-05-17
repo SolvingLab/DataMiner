@@ -1,0 +1,53 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: dataminer-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-dataminer}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-dataminer}
+      POSTGRES_DB: ${POSTGRES_DB:-dataminer}
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-dataminer}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8893:8893"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+      - ./GEO_Annotation:/app/GEO_Annotation:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-dataminer}:${POSTGRES_PASSWORD:-dataminer}@db:5432/${POSTGRES_DB:-dataminer}
+      - LLM_API_KEY=${LLM_API_KEY}
+      - LLM_BASE_URL=${LLM_BASE_URL:-https://api.deepseek.com/v1}
+      - LLM_MODEL=${LLM_MODEL:-deepseek-chat}
+      - GLM_API_KEY=${GLM_API_KEY}
+      - EXECUTOR_MODE=${EXECUTOR_MODE:-docker}
+      - SANDBOX_IMAGE=${SANDBOX_IMAGE:-dataminer-sandbox}
+      - MAX_DAILY_EXECUTIONS=${MAX_DAILY_EXECUTIONS:-200}
+      - CODE_EXECUTION_TIMEOUT=${CODE_EXECUTION_TIMEOUT:-600}
+      - SANDBOX_MEM_LIMIT=${SANDBOX_MEM_LIMIT:-16g}
+      - SANDBOX_CPU_COUNT=${SANDBOX_CPU_COUNT:-4}
+      - SANDBOX_NETWORK=${SANDBOX_NETWORK:-bridge}
+      - MAX_UPLOAD_SIZE_MB=${MAX_UPLOAD_SIZE_MB:-2048}
+      - ANNOTATIONS_DIR=/app/GEO_Annotation
+      - JWT_SECRET=${JWT_SECRET}
+      - ENV=production
+
+volumes:
+  pgdata:

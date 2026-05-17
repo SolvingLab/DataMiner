@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.env
+backend/.env
+
+# API keys (NEVER commit)
+_ncbi_keys.csv
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Data & runtime
+data/
+backend/data/
+backend/logs/
+backend/*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# R temp
+*.Rhistory
+*.RData
+.Rproj.user/
+
+# Dev session files
+CHECKPOINT.md
+CONTEXT.md
+CONTINUE.md
+PLAN_V2.md
+prd-state.md
+refine-state.md
+
+# Runtime artifacts
+scripts/geo_import_checkpoint.json
+scripts/geo_import.log
+
+# Cursor IDE
+.cursor/

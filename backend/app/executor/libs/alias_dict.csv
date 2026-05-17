@@ -1,0 +1,85 @@
+field_name,raw_value,standard_value,ontology_system,ontology_code,confidence
+grade,G1,Grade 1,NCIt,C28077,high
+grade,G2,Grade 2,NCIt,C28078,high
+grade,G3,Grade 3,NCIt,C28079,high
+grade,Grade 1,Grade 1,NCIt,C28077,high
+grade,Grade 2,Grade 2,NCIt,C28078,high
+grade,Grade 3,Grade 3,NCIt,C28079,high
+grade,Grade I,Grade 1,NCIt,C28077,high
+grade,Grade II,Grade 2,NCIt,C28078,high
+grade,Grade III,Grade 3,NCIt,C28079,high
+grade,Low,Grade 1,NCIt,C28077,high
+grade,Intermediate,Grade 2,NCIt,C28078,high
+grade,High,Grade 3,NCIt,C28079,high
+grade,well differentiated,Grade 1,NCIt,C28077,high
+grade,moderately differentiated,Grade 2,NCIt,C28078,high
+grade,poorly differentiated,Grade 3,NCIt,C28079,high
+grade,undifferentiated,Grade 4,NCIt,C28080,high
+er_status,Positive,Positive,NCIt,C15493,high
+er_status,Negative,Negative,NCIt,C15492,high
+er_status,ER+,Positive,NCIt,C15493,high
+er_status,ER-,Negative,NCIt,C15492,high
+er_status,pos,Positive,NCIt,C15493,high
+er_status,neg,Negative,NCIt,C15492,high
+er_status,+,Positive,NCIt,C15493,high
+er_status,-,Negative,NCIt,C15492,high
+er_status,1,Positive,NCIt,C15493,high
+er_status,0,Negative,NCIt,C15492,high
+pr_status,Positive,Positive,NCIt,C15497,high
+pr_status,Negative,Negative,NCIt,C15496,high
+pr_status,PR+,Positive,NCIt,C15497,high
+pr_status,PR-,Negative,NCIt,C15496,high
+pr_status,pos,Positive,NCIt,C15497,high
+pr_status,neg,Negative,NCIt,C15496,high
+pr_status,+,Positive,NCIt,C15497,high
+pr_status,-,Negative,NCIt,C15496,high
+pr_status,1,Positive,NCIt,C15497,high
+pr_status,0,Negative,NCIt,C15496,high
+her2_status,Positive,Positive,NCIt,C68748,high
+her2_status,Negative,Negative,NCIt,C68749,high
+her2_status,HER2+,Positive,NCIt,C68748,high
+her2_status,HER2-,Negative,NCIt,C68749,high
+her2_status,pos,Positive,NCIt,C68748,high
+her2_status,neg,Negative,NCIt,C68749,high
+her2_status,+,Positive,NCIt,C68748,high
+her2_status,-,Negative,NCIt,C68749,high
+her2_status,1,Positive,NCIt,C68748,high
+her2_status,0,Negative,NCIt,C68749,high
+her2_status,2+,Equivocal,NCIt,C68750,high
+her2_status,3+,Positive,NCIt,C68748,high
+her2_status,0/1+,Negative,NCIt,C68749,high
+stage,I,Stage I,AJCC,I,high
+stage,II,Stage II,AJCC,II,high
+stage,III,Stage III,AJCC,III,high
+stage,IV,Stage IV,AJCC,IV,high
+stage,IA,Stage IA,AJCC,IA,high
+stage,IB,Stage IB,AJCC,IB,high
+stage,IIA,Stage IIA,AJCC,IIA,high
+stage,IIB,Stage IIB,AJCC,IIB,high
+stage,IIIA,Stage IIIA,AJCC,IIIA,high
+stage,IIIB,Stage IIIB,AJCC,IIIB,high
+stage,IIIC,Stage IIIC,AJCC,IIIC,high
+stage,Stage 1,Stage I,AJCC,I,high
+stage,Stage 2,Stage II,AJCC,II,high
+stage,Stage 3,Stage III,AJCC,III,high
+stage,Stage 4,Stage IV,AJCC,IV,high
+stage,Stage I,Stage I,AJCC,I,high
+stage,Stage II,Stage II,AJCC,II,high
+stage,Stage III,Stage III,AJCC,III,high
+stage,Stage IV,Stage IV,AJCC,IV,high
+vital_status,Alive,Alive,NCIt,C37987,high
+vital_status,Dead,Dead,NCIt,C28554,high
+vital_status,alive,Alive,NCIt,C37987,high
+vital_status,dead,Dead,NCIt,C28554,high
+vital_status,living,Alive,NCIt,C37987,high
+vital_status,deceased,Dead,NCIt,C28554,high
+vital_status,0,Alive,NCIt,C37987,high
+vital_status,1,Dead,NCIt,C28554,high
+sex,Male,Male,NCIt,C20197,high
+sex,Female,Female,NCIt,C16576,high
+sex,M,Male,NCIt,C20197,high
+sex,F,Female,NCIt,C16576,high
+sex,male,Male,NCIt,C20197,high
+sex,female,Female,NCIt,C16576,high
+sex,1,Male,NCIt,C20197,high
+sex,2,Female,NCIt,C16576,high

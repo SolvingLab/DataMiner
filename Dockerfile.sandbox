@@ -1,0 +1,27 @@
+FROM python:3.12-slim
+
+# apt: 清华源
+RUN sed -i 's|deb.debian.org|mirrors.tuna.tsinghua.edu.cn|g' /etc/apt/sources.list.d/debian.sources 2>/dev/null || true
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    r-base r-base-dev libcurl4-openssl-dev libssl-dev libxml2-dev \
+    libhdf5-dev pkg-config \
+    curl wget gzip tar jq git \
+    && rm -rf /var/lib/apt/lists/*
+
+# R: 西湖大学 CRAN 镜像
+RUN R -e "options(repos = c(CRAN = 'https://mirrors.westlake.edu.cn/CRAN/')); \
+    install.packages(c('data.table','tidyverse','BiocManager','Seurat'))" \
+ && R -e "options(repos = c(CRAN = 'https://mirrors.westlake.edu.cn/CRAN/')); \
+    BiocManager::install(c('GEOquery','SingleCellExperiment'))"
+
+# pip: 清华源
+RUN pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple \
+    pandas numpy biopython requests openpyxl scipy \
+    beautifulsoup4 lxml xlrd pyarrow \
+    scanpy anndata h5py loompy \
+    scikit-learn matplotlib seaborn
+
+RUN useradd -m sandbox
+USER sandbox
+WORKDIR /workspace

@@ -1,0 +1,5 @@
+file,type,organism,genome_build,source,rows,description,lookup_key
+GPL/,probe_annotation,multi,NA,tidywork_cleaned,varies,"531 per-platform probe-to-gene CSVs in GPL/ directory. Each file: probe_id,gene_symbol.",platform
+anno_grch38.csv,genome_annotation,Homo sapiens,GRCh38,Ensembl/GENCODE,66533,"Human gene annotation with coordinates and biotype. Bridge to GPL via gene_symbol.",ensembl_gene_id
+anno_gc_vm32.csv,genome_annotation,Mus musculus,GRCm39/vM32,GENCODE vM32,56953,"Mouse gene annotation with coordinates and biotype.",ensembl_gene_id
+ncbi_trans2gene.csv,gene_crossref,Homo sapiens,NA,NCBI Gene,238409,"Gene ID cross-reference: symbol/Entrez/HGNC/UniProt/Ensembl/OMIM. Synonyms expanded to one row each.",symbol
